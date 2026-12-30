@@ -1,0 +1,14 @@
+<h1>Margin of Safety Checker</h1>
+<p>Price: <input id="price" type="number"></p>
+<p>Fair value: <input id="fair" type="number"></p>
+<button onclick="check()">Check</button>
+<h2 id="result"></h2>
+
+<script>
+function check() {
+  let price = Number(document.getElementById("price").value);
+  let fair = Number(document.getElementById("fair").value);
+  let result = price < fair * 0.8 ? "Undervalued" : "Skip";
+  document.getElementById("result").innerText = result;
+}
+</script>
